@@ -1,0 +1,153 @@
+{
+  "_readme": "Numbers copied verbatim from paper/main.pdf (strings keep the printed precision). 'dir' is 'lower' or 'higher' is better. tools/validate_site.py checks every value against the PDF text. Do not edit numbers without author approval.",
+  "source": "Modaliff, AAAI 2027 (supplied main.pdf)",
+  "tables": {
+    "fidelity": {
+      "paper_ref": "Table 1",
+      "caption": "Fidelity metrics for cross-modal generation (lower FID/FAD, higher CIDEr is better).",
+      "columns": [
+        {"key": "t2i", "route": "T→I", "metric": "FID", "dir": "lower"},
+        {"key": "a2i", "route": "A→I", "metric": "FID", "dir": "lower"},
+        {"key": "i2t", "route": "I→T", "metric": "CIDEr", "dir": "higher"},
+        {"key": "a2t", "route": "A→T", "metric": "CIDEr", "dir": "higher"},
+        {"key": "t2a", "route": "T→A", "metric": "FAD", "dir": "lower"},
+        {"key": "i2a", "route": "I→A", "metric": "FAD", "dir": "lower"}
+      ],
+      "rows": [
+        {"method": "SD3-Medium", "group": "specialist", "values": {"t2i": "25.40"}},
+        {"method": "Sound2Vision", "group": "specialist", "values": {"a2i": "42.55"}},
+        {"method": "LLaVA-Next", "group": "specialist", "values": {"i2t": "109.3"}},
+        {"method": "Qwen2-Audio", "group": "specialist", "values": {"a2t": "4.64"}},
+        {"method": "AudioLDM-L", "group": "specialist", "values": {"t2a": "1.96"}},
+        {"method": "Seeing&Hearing", "group": "specialist", "values": {"i2a": "5.31"}},
+        {"method": "CoDi*", "group": "generalist", "values": {"t2i": "24.68", "a2i": "56.64", "i2t": "14.01", "a2t": "6.61", "t2a": "9.72", "i2a": "16.34"}},
+        {"method": "OmniFlow*", "group": "generalist", "values": {"t2i": "23.84", "a2i": "72.31", "i2t": "43.60", "a2t": "31.79", "t2a": "2.48", "i2a": "3.69"}},
+        {"method": "FlowBind*", "group": "generalist", "values": {"t2i": "17.39", "a2i": "36.48", "i2t": "37.35", "a2t": "36.05", "t2a": "5.19", "i2a": "2.52"}},
+        {"method": "Modaliff", "group": "ours", "values": {"t2i": "13.77", "a2i": "19.02", "i2t": "44.47", "a2t": "41.30", "t2a": "1.31", "i2a": "1.89"}},
+        {"method": "Modaliff-noVGG", "group": "ours", "values": {"t2i": "14.18", "a2i": "57.23", "i2t": "46.69", "a2t": "41.57", "t2a": "1.73", "i2a": "3.16"}}
+      ]
+    },
+    "alignment": {
+      "paper_ref": "Table 2",
+      "caption": "Semantic alignment scores for cross-modal generation (higher is better).",
+      "columns": [
+        {"key": "t2i", "route": "T→I", "metric": "CLIP", "dir": "higher"},
+        {"key": "i2t", "route": "I→T", "metric": "CLIP", "dir": "higher"},
+        {"key": "a2t", "route": "A→T", "metric": "CLAP", "dir": "higher"},
+        {"key": "t2a", "route": "T→A", "metric": "CLAP", "dir": "higher"},
+        {"key": "a2i", "route": "A→I", "metric": "ImgBind", "dir": "higher"},
+        {"key": "i2a", "route": "I→A", "metric": "ImgBind", "dir": "higher"}
+      ],
+      "rows": [
+        {"method": "SD3-Medium", "group": "specialist", "values": {"t2i": "31.60"}},
+        {"method": "Sound2Vision", "group": "specialist", "values": {"a2i": "26.71"}},
+        {"method": "LLaVA-Next", "group": "specialist", "values": {"i2t": "32.14"}},
+        {"method": "Qwen2-Audio", "group": "specialist", "values": {"a2t": "17.09"}},
+        {"method": "AudioLDM-L", "group": "specialist", "values": {"t2a": "36.05"}},
+        {"method": "Seeing&Hearing", "group": "specialist", "values": {"i2a": "30.69"}},
+        {"method": "CoDi*", "group": "generalist", "values": {"t2i": "30.32", "i2t": "26.1", "a2t": "17.86", "t2a": "10.23", "a2i": "15.96", "i2a": "5.53"}},
+        {"method": "OmniFlow*", "group": "generalist", "values": {"t2i": "31.70", "i2t": "27.8", "a2t": "48.65", "t2a": "33.13", "a2i": "8.56", "i2a": "13.91"}},
+        {"method": "FlowBind*", "group": "generalist", "values": {"t2i": "27.69", "i2t": "28.38", "a2t": "41.31", "t2a": "42.30", "a2i": "24.43", "i2a": "21.11"}},
+        {"method": "Modaliff", "group": "ours", "values": {"t2i": "30.65", "i2t": "28.11", "a2t": "40.01", "t2a": "45.71", "a2i": "24.83", "i2a": "27.99"}},
+        {"method": "Modaliff-noVGG", "group": "ours", "values": {"t2i": "30.37", "i2t": "28.45", "a2t": "39.42", "t2a": "44.01", "a2i": "12.83", "i2a": "13.79"}}
+      ]
+    },
+    "multi_condition": {
+      "paper_ref": "Table 3",
+      "caption": "ImageBind scores for multi-condition generation; each column scores the output against one condition (higher is better). This capability is unavailable in OmniFlow's released code.",
+      "column_groups": [
+        {"label": "(T+A)→I", "task": "ta2i", "span": 2},
+        {"label": "(I+A)→T", "task": "ia2t", "span": 2},
+        {"label": "(T+I)→A", "task": "ti2a", "span": 2}
+      ],
+      "columns": [
+        {"key": "ta2i_t", "route": "(T+A)→I", "metric": "T-I", "dir": "higher"},
+        {"key": "ta2i_a", "route": "(T+A)→I", "metric": "A-I", "dir": "higher"},
+        {"key": "ia2t_i", "route": "(I+A)→T", "metric": "I-T", "dir": "higher"},
+        {"key": "ia2t_a", "route": "(I+A)→T", "metric": "A-T", "dir": "higher"},
+        {"key": "ti2a_t", "route": "(T+I)→A", "metric": "T-A", "dir": "higher"},
+        {"key": "ti2a_i", "route": "(T+I)→A", "metric": "I-A", "dir": "higher"}
+      ],
+      "rows": [
+        {"method": "CoDi", "group": "generalist", "values": {"ta2i_t": "22.97", "ta2i_a": "22.93", "ia2t_i": "15.05", "ia2t_a": "19.51", "ti2a_t": "8.21", "ti2a_i": "3.30"}},
+        {"method": "FlowBind", "group": "generalist", "values": {"ta2i_t": "27.71", "ta2i_a": "20.82", "ia2t_i": "20.21", "ia2t_a": "20.54", "ti2a_t": "12.92", "ti2a_i": "9.60"}},
+        {"method": "Modaliff (CFG)", "group": "ours", "values": {"ta2i_t": "23.39", "ta2i_a": "20.93", "ia2t_i": "21.92", "ia2t_a": "17.13", "ti2a_t": "20.89", "ti2a_i": "13.89"}},
+        {"method": "Modaliff (Finetuned)", "group": "ours", "values": {"ta2i_t": "29.41", "ta2i_a": "16.36", "ia2t_i": "24.28", "ia2t_a": "18.35", "ti2a_t": "22.10", "ti2a_i": "14.08"}}
+      ]
+    },
+    "gamma_band": {
+      "paper_ref": "Table 4",
+      "caption": "ImageBind score between the target and each condition for γmin ∈ {0, 0.2, 0.4, 0.6} with γmax = 0.8; each setting finetunes on 10K composed samples.",
+      "row_header": "γmin",
+      "columns": [
+        {"key": "ta2i_t", "route": "(T+A)→I", "metric": "T-I", "dir": "higher"},
+        {"key": "ta2i_a", "route": "(T+A)→I", "metric": "A-I", "dir": "higher"},
+        {"key": "ia2t_i", "route": "(I+A)→T", "metric": "I-T", "dir": "higher"},
+        {"key": "ia2t_a", "route": "(I+A)→T", "metric": "A-T", "dir": "higher"},
+        {"key": "ti2a_t", "route": "(T+I)→A", "metric": "T-A", "dir": "higher"},
+        {"key": "ti2a_i", "route": "(T+I)→A", "metric": "I-A", "dir": "higher"}
+      ],
+      "rows": [
+        {"method": "0", "group": "ours", "values": {"ta2i_t": "26.80", "ta2i_a": "16.42", "ia2t_i": "23.23", "ia2t_a": "14.98", "ti2a_t": "16.28", "ti2a_i": "12.71"}},
+        {"method": "0.2", "group": "ours", "values": {"ta2i_t": "27.13", "ta2i_a": "16.36", "ia2t_i": "23.55", "ia2t_a": "14.35", "ti2a_t": "16.43", "ti2a_i": "12.33"}},
+        {"method": "0.4", "group": "ours", "values": {"ta2i_t": "27.25", "ta2i_a": "15.60", "ia2t_i": "23.90", "ia2t_a": "13.65", "ti2a_t": "16.84", "ti2a_i": "11.78"}},
+        {"method": "0.6", "group": "ours", "values": {"ta2i_t": "27.78", "ta2i_a": "15.37", "ia2t_i": "23.98", "ia2t_a": "12.13", "ti2a_t": "17.04", "ti2a_i": "11.20"}}
+      ]
+    },
+    "parameterization": {
+      "paper_ref": "Table 7",
+      "caption": "Fidelity of the reduced 159M-parameter model under different diffusion parameterizations (FID for T→I and CIDEr for I→T on 5K MSCOCO samples; not comparable with Table 1).",
+      "row_header": "Prediction",
+      "columns": [
+        {"key": "t2i", "route": "T→I", "metric": "FID", "dir": "lower"},
+        {"key": "i2t", "route": "I→T", "metric": "CIDEr", "dir": "higher"},
+        {"key": "t2a", "route": "T→A", "metric": "FAD", "dir": "lower"},
+        {"key": "a2t", "route": "A→T", "metric": "CIDEr", "dir": "higher"},
+        {"key": "a2i", "route": "A→I", "metric": "FID", "dir": "lower"},
+        {"key": "i2a", "route": "I→A", "metric": "FAD", "dir": "lower"}
+      ],
+      "rows": [
+        {"method": "ϵ − x₀ (RF)", "group": "ours", "values": {"t2i": "32.37", "i2t": "46.01", "t2a": "1.66", "a2t": "44.26", "a2i": "36.10", "i2a": "1.69"}},
+        {"method": "ϵ", "group": "ours", "values": {"t2i": "74.29", "i2t": "22.31", "t2a": "1.82", "a2t": "41.29", "a2i": "159.46", "i2a": "1.91"}},
+        {"method": "aₜϵ − σₜx₀ (v)", "group": "ours", "values": {"t2i": "28.39", "i2t": "29.57", "t2a": "1.74", "a2t": "41.08", "a2i": "34.27", "i2a": "1.87"}},
+        {"method": "x₀", "group": "ours", "values": {"t2i": "24.45", "i2t": "36.91", "t2a": "1.33", "a2t": "40.43", "a2i": "29.85", "i2a": "1.49"}}
+      ]
+    },
+    "attributes": {
+      "paper_ref": "Table 8",
+      "caption": "Ablation of the attribute tuple and token-wise AdaLN (159M model, 400K iterations; FID for T→I and CIDEr for I→T on 5K MSCOCO samples).",
+      "row_header": "Variant",
+      "columns": [
+        {"key": "t2i", "route": "T→I", "metric": "FID", "dir": "lower"},
+        {"key": "i2t", "route": "I→T", "metric": "CIDEr", "dir": "higher"},
+        {"key": "t2a", "route": "T→A", "metric": "FAD", "dir": "lower"},
+        {"key": "a2t", "route": "A→T", "metric": "CIDEr", "dir": "higher"}
+      ],
+      "rows": [
+        {"method": "Full model", "group": "ours", "values": {"t2i": "24.45", "i2t": "36.91", "t2a": "1.33", "a2t": "40.43"}},
+        {"method": "w/o attributes", "group": "ours", "values": {"t2i": "54.35", "i2t": "25.53", "t2a": "7.21", "a2t": "26.54"}},
+        {"method": "Seq.-level AdaLN", "group": "ours", "values": {"t2i": "28.57", "i2t": "31.22", "t2a": "3.76", "a2t": "31.32"}}
+      ]
+    }
+  },
+  "denoiser_size": {
+    "paper_ref": "Table 5",
+    "caption": "Trainable denoiser size only (diffusion backbone). Frozen encoders/decoders are excluded, so these are not end-to-end parameter counts.",
+    "rows": [
+      {"method": "Modaliff", "group": "ours", "params_m": 558, "label": "558M", "backbone": "Multimodal Diffusion Transformer"},
+      {"method": "FlowBind", "group": "generalist", "params_m": 568, "label": "568M", "backbone": "MLP"},
+      {"method": "OmniFlow", "group": "generalist", "params_m": 3400, "label": "3.4B", "backbone": "SD3-DiT"},
+      {"method": "CoDi", "group": "generalist", "params_m": 4300, "label": "4.3B", "backbone": "2D+1D UNet"}
+    ]
+  },
+  "training_data": {
+    "paper_ref": "Table 6",
+    "caption": "Paired training data per modality pair, as listed in the paper.",
+    "rows": [
+      {"method": "CoDi", "format": "Aligned tuples + Pairwise", "text_image": "400M", "text_audio": "3.5M", "image_audio": "2M"},
+      {"method": "OmniFlow", "format": "Aligned tuples + Pairwise", "text_image": "28M", "text_audio": "2.4M", "image_audio": "2.2M"},
+      {"method": "FlowBind", "format": "Pairwise", "text_image": "272K", "text_audio": "92K", "image_audio": "184K"},
+      {"method": "Modaliff", "format": "Pairwise", "text_image": "800K", "text_audio": "92K", "image_audio": "184K (optional)"}
+    ]
+  }
+}

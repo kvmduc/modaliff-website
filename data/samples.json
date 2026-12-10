@@ -1,0 +1,1839 @@
+{
+ "generated_by": "tools/prepare_assets.py",
+ "random_seed": 2027,
+ "figures": {
+  "fig1_architecture": {
+   "src": "assets/figures/fig1_architecture.webp",
+   "width": 2108,
+   "height": 1018,
+   "paper_ref": "Figure 1"
+  },
+  "fig2_ta2i": {
+   "src": "assets/figures/fig2_ta2i.webp",
+   "width": 891,
+   "height": 573,
+   "paper_ref": "Figure 2 (left)"
+  },
+  "fig2_ia2t": {
+   "src": "assets/figures/fig2_ia2t.webp",
+   "width": 900,
+   "height": 573,
+   "paper_ref": "Figure 2 (right)"
+  },
+  "fig3_ti2i": {
+   "src": "assets/figures/fig3_ti2i.webp",
+   "width": 861,
+   "height": 707,
+   "paper_ref": "Figure 3"
+  },
+  "fig4_role_pe": {
+   "src": "assets/figures/fig4_role_pe.webp",
+   "width": 835,
+   "height": 419,
+   "paper_ref": "Figure 4"
+  },
+  "fig5_text_ae": {
+   "src": "assets/figures/fig5_text_ae.webp",
+   "width": 1205,
+   "height": 837,
+   "paper_ref": "Figure 5"
+  },
+  "fig10_cfg_scale": {
+   "src": "assets/figures/fig10_cfg_scale.webp",
+   "width": 1488,
+   "height": 311,
+   "paper_ref": "Figure 10"
+  },
+  "fig11_poe_weights": {
+   "src": "assets/figures/fig11_poe_weights.webp",
+   "width": 1667,
+   "height": 478,
+   "paper_ref": "Figure 11"
+  },
+  "fig16_ta2i": {
+   "src": "assets/figures/fig16_ta2i.webp",
+   "width": 990,
+   "height": 819,
+   "paper_ref": "Figure 16"
+  },
+  "fig17_ti2i": {
+   "src": "assets/figures/fig17_ti2i.webp",
+   "width": 990,
+   "height": 1090,
+   "paper_ref": "Figure 17"
+  },
+  "fig18_ia2t": {
+   "src": "assets/figures/fig18_ia2t.webp",
+   "width": 990,
+   "height": 1327,
+   "paper_ref": "Figure 18"
+  }
+ },
+ "sets": {
+  "t2i": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "t2i-0000145",
+      "source_id": "MSCOCO-val #145",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A bunch of colorful umbrellas hanging from trees in a forest."
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/t2i/0000145/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/t2i/0000145/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/t2i/0000145/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/t2i/0000145/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "t2i-0000768",
+      "source_id": "MSCOCO-val #768",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "a little boy wearing a tie and a fake mustache"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/t2i/0000768/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/t2i/0000768/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/t2i/0000768/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/t2i/0000768/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "t2i-0000993",
+      "source_id": "MSCOCO-val #993",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A older man sitting at a laptop with a fireplace behind him"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/t2i/0000993/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/t2i/0000993/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/t2i/0000993/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/t2i/0000993/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "t2i-0000485",
+      "source_id": "MSCOCO-val #485",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "An adult polar bear is swimming in the water."
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/t2i/0000485/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/t2i/0000485/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/t2i/0000485/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/t2i/0000485/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "i2t": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "i2t-0000161",
+      "source_id": "MSCOCO-val #161",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2t/0000161/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (MSCOCO)",
+       "value": "A man sitting on top of a bench near some pigeons."
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "A man sits on a bench surrounded by a group of pigeons."
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "A man in a man coat sitting on a bench with two birds standing around him and a trashcan."
+       },
+       "codi": {
+        "type": "text",
+        "value": "dog sitting at someone in his chicken."
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "a man sitting at a table with a bird and other birds, holding a cane and surrounded by other people"
+       }
+      }
+     },
+     {
+      "id": "i2t-0000671",
+      "source_id": "MSCOCO-val #671",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2t/0000671/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (MSCOCO)",
+       "value": "A little girl holds up a big blue umbrella."
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "A young girl is holding an umbrella."
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "A little child with an umbrella and green coat is holding an umbrella over their shoulder."
+       },
+       "codi": {
+        "type": "text",
+        "value": "girl has a bag"
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "a young girl holding a blue jacket and a red shoe while standing next to a yellow umbrella"
+       }
+      }
+     },
+     {
+      "id": "i2t-0002884",
+      "source_id": "MSCOCO-val #2884",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2t/0002884/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (MSCOCO)",
+       "value": "Two giraffe standing next to each other on a grassy field."
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "Two giraffes are standing in a grassy field."
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "Two rhinos laying in the grass with large skyscrapers behind them."
+       },
+       "codi": {
+        "type": "text",
+        "value": "two males and two goats sitting in a giraffe."
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "two elephants walking through a grassy field with palm trees in the background"
+       }
+      }
+     },
+     {
+      "id": "i2t-0001077",
+      "source_id": "MSCOCO-val #1077",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2t/0001077/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (MSCOCO)",
+       "value": "A cat laying on top of a table in front of a mirror."
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "A cat is sitting in front of a mirror."
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "A kitten is sitting and looking at the mirror."
+       },
+       "codi": {
+        "type": "text",
+        "value": "a cat sat a mirror"
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "a cat sitting on top of a wall with some paintings"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "a2i": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "a2i-0000171",
+      "source_id": "VGGSound-test #171",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2i/0000171/input.mp3",
+        "duration": 10.01
+       }
+      ],
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "lions growling"
+      },
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/a2i/0000171/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "ours_novgg": {
+        "type": "image",
+        "src": "assets/images/a2i/0000171/ours_novgg.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/a2i/0000171/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/a2i/0000171/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/a2i/0000171/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "a2i-0000057",
+      "source_id": "VGGSound-test #57",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2i/0000057/input.mp3",
+        "duration": 10.01
+       }
+      ],
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "subway, metro, underground"
+      },
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/a2i/0000057/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "ours_novgg": {
+        "type": "image",
+        "src": "assets/images/a2i/0000057/ours_novgg.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/a2i/0000057/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/a2i/0000057/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/a2i/0000057/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "a2i-0011600",
+      "source_id": "VGGSound-test #11600",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2i/0011600/input.mp3",
+        "duration": 10.01
+       }
+      ],
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "baltimore oriole calling"
+      },
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/a2i/0011600/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "ours_novgg": {
+        "type": "image",
+        "src": "assets/images/a2i/0011600/ours_novgg.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/a2i/0011600/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/a2i/0011600/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/a2i/0011600/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     },
+     {
+      "id": "a2i-0011721",
+      "source_id": "VGGSound-test #11721",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2i/0011721/input.mp3",
+        "duration": 10.01
+       }
+      ],
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "stream burbling"
+      },
+      "outputs": {
+       "ours": {
+        "type": "image",
+        "src": "assets/images/a2i/0011721/ours.webp",
+        "width": 256,
+        "height": 256
+       },
+       "ours_novgg": {
+        "type": "image",
+        "src": "assets/images/a2i/0011721/ours_novgg.webp",
+        "width": 256,
+        "height": 256
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/a2i/0011721/flowbind.webp",
+        "width": 256,
+        "height": 256
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/a2i/0011721/codi.webp",
+        "width": 256,
+        "height": 256
+       },
+       "omniflow": {
+        "type": "image",
+        "src": "assets/images/a2i/0011721/omniflow.webp",
+        "width": 256,
+        "height": 256
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "a2t": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "a2t-0000500",
+      "source_id": "AudioCaps-test #500",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2t/0000500/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (AudioCaps)",
+       "value": "waves coming against the shoreline"
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "waves crash against a shoreline"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "loud vibrations and water in a stream"
+       },
+       "codi": {
+        "type": "text",
+        "value": "sea birds wets from the ocean."
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "Waves are crashing in the background"
+       }
+      }
+     },
+     {
+      "id": "a2t-0000055",
+      "source_id": "AudioCaps-test #55",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2t/0000055/input.mp3",
+        "duration": 9.35
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (AudioCaps)",
+       "value": "a vehicle engine revving then accelerating at a high rate as a metal surface is whipped followed by tires skidding"
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "a vehicle accelerates and tires squeal"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "a vehicle accelerates quickly with a humming turning off"
+       },
+       "codi": {
+        "type": "text",
+        "value": "a driver driving on a highway heading to a car coming on from highway"
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "A car engine revs and tires squeal"
+       }
+      }
+     },
+     {
+      "id": "a2t-0000216",
+      "source_id": "AudioCaps-test #216",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2t/0000216/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (AudioCaps)",
+       "value": "a person types on a keyboard"
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "short typing on a computer keyboard"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "constant typing and clicking on computer keyboard noises"
+       },
+       "codi": {
+        "type": "text",
+        "value": "typing computer for the person using a computer"
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "Paper is typing"
+       }
+      }
+     },
+     {
+      "id": "a2t-0000240",
+      "source_id": "AudioCaps-test #240",
+      "conditions": [
+       {
+        "type": "audio",
+        "src": "assets/audio/a2t/0000240/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "reference": {
+       "label": "Reference caption (AudioCaps)",
+       "value": "continuous snoring of a person"
+      },
+      "outputs": {
+       "ours": {
+        "type": "text",
+        "value": "a person is snoring while sleeping"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "an animal is snoring while sleeping and then growls"
+       },
+       "codi": {
+        "type": "text",
+        "value": "dog sleeping and"
+       },
+       "omniflow": {
+        "type": "text",
+        "value": "A person snoring"
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "t2a": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "t2a-650",
+      "source_id": "AudioCaps-test #650",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "a man talking as a helicopter flies by"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/t2a/650/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/t2a/650/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/t2a/650/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/t2a/650/omniflow.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "t2a-559",
+      "source_id": "AudioCaps-test #559",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "a gunshot is followed by a click and clack and then a second gunshot"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/t2a/559/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/t2a/559/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/t2a/559/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/t2a/559/omniflow.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "t2a-57",
+      "source_id": "AudioCaps-test #57",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "a rolling train blows its horn multiple times"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/t2a/57/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/t2a/57/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/t2a/57/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/t2a/57/omniflow.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "t2a-487",
+      "source_id": "AudioCaps-test #487",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "rain and light thunder"
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/t2a/487/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/t2a/487/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/t2a/487/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/t2a/487/omniflow.mp3",
+        "duration": 10.24
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "i2a": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "i2a-ADtA2TMXVvo_000042",
+      "source_id": "VGGSound-test ADtA2TMXVvo_000042",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2a/ADtA2TMXVvo_000042/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/i2a/ADtA2TMXVvo_000042/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/i2a/ADtA2TMXVvo_000042/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/i2a/ADtA2TMXVvo_000042/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/i2a/ADtA2TMXVvo_000042/omniflow.mp3",
+        "duration": 10.24
+       }
+      },
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "playing cornet"
+      }
+     },
+     {
+      "id": "i2a-b_kvMCmoZw0_000030",
+      "source_id": "VGGSound-test b_kvMCmoZw0_000030",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2a/b_kvMCmoZw0_000030/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/i2a/b_kvMCmoZw0_000030/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/i2a/b_kvMCmoZw0_000030/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/i2a/b_kvMCmoZw0_000030/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/i2a/b_kvMCmoZw0_000030/omniflow.mp3",
+        "duration": 10.24
+       }
+      },
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "rowboat, canoe, kayak rowing"
+      }
+     },
+     {
+      "id": "i2a-W_UE04p_tYY_000105",
+      "source_id": "VGGSound-test W_UE04p_tYY_000105",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2a/W_UE04p_tYY_000105/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/i2a/W_UE04p_tYY_000105/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/i2a/W_UE04p_tYY_000105/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/i2a/W_UE04p_tYY_000105/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/i2a/W_UE04p_tYY_000105/omniflow.mp3",
+        "duration": 10.24
+       }
+      },
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "playing glockenspiel"
+      }
+     },
+     {
+      "id": "i2a-l5O87Umi7DI_000210",
+      "source_id": "VGGSound-test l5O87Umi7DI_000210",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/i2a/l5O87Umi7DI_000210/input.webp",
+        "width": 256,
+        "height": 256
+       }
+      ],
+      "outputs": {
+       "ours": {
+        "type": "audio",
+        "src": "assets/audio/i2a/l5O87Umi7DI_000210/ours.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/i2a/l5O87Umi7DI_000210/flowbind.mp3",
+        "duration": 5.12
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/i2a/l5O87Umi7DI_000210/codi.mp3",
+        "duration": 10.24
+       },
+       "omniflow": {
+        "type": "audio",
+        "src": "assets/audio/i2a/l5O87Umi7DI_000210/omniflow.mp3",
+        "duration": 10.24
+       }
+      },
+      "reference": {
+       "label": "VGGSound class (not given to the model)",
+       "value": "playing bass guitar"
+      }
+     }
+    ]
+   }
+  ],
+  "ta2i": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "ta2i-000002072-bYcNTWgMOec_50",
+      "source_id": "000002072-bYcNTWgMOec_50",
+      "figure": "Fig. 2",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A large house on cliff overlooking ocean."
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ta2i/000002072-bYcNTWgMOec_50/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ta2i/000002072-bYcNTWgMOec_50/ours_ft.webp",
+        "width": 254,
+        "height": 254
+       },
+       "ours_cfg": {
+        "type": "image",
+        "src": "assets/images/ta2i/000002072-bYcNTWgMOec_50/ours_cfg.webp",
+        "width": 254,
+        "height": 254
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ta2i/000002072-bYcNTWgMOec_50/flowbind.webp",
+        "width": 254,
+        "height": 254
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ta2i/000002072-bYcNTWgMOec_50/codi.webp",
+        "width": 254,
+        "height": 254
+       }
+      },
+      "reference": {
+       "label": "AudioCaps caption of the input audio (not given to the model)",
+       "value": "waves are moving across the water and crashing ashore"
+      }
+     },
+     {
+      "id": "ta2i-000064777-BrIm11Uf6Ik_30",
+      "source_id": "000064777-BrIm11Uf6Ik_30",
+      "figure": "Fig. 2",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A photo of a boat in the water."
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ta2i/000064777-BrIm11Uf6Ik_30/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ta2i/000064777-BrIm11Uf6Ik_30/ours_ft.webp",
+        "width": 254,
+        "height": 254
+       },
+       "ours_cfg": {
+        "type": "image",
+        "src": "assets/images/ta2i/000064777-BrIm11Uf6Ik_30/ours_cfg.webp",
+        "width": 254,
+        "height": 254
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ta2i/000064777-BrIm11Uf6Ik_30/flowbind.webp",
+        "width": 254,
+        "height": 254
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ta2i/000064777-BrIm11Uf6Ik_30/codi.webp",
+        "width": 254,
+        "height": 254
+       }
+      },
+      "reference": {
+       "label": "AudioCaps caption of the input audio (not given to the model)",
+       "value": "a motor boat traveling quickly on water, crashing waves and wind followed by light thumps"
+      }
+     },
+     {
+      "id": "ta2i-000008703-2mgALEJv8Zs_30",
+      "source_id": "000008703-2mgALEJv8Zs_30",
+      "figure": "Fig. 2",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A woman with a flower crown."
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ta2i/000008703-2mgALEJv8Zs_30/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ta2i/000008703-2mgALEJv8Zs_30/ours_ft.webp",
+        "width": 254,
+        "height": 254
+       },
+       "ours_cfg": {
+        "type": "image",
+        "src": "assets/images/ta2i/000008703-2mgALEJv8Zs_30/ours_cfg.webp",
+        "width": 254,
+        "height": 254
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ta2i/000008703-2mgALEJv8Zs_30/flowbind.webp",
+        "width": 254,
+        "height": 254
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ta2i/000008703-2mgALEJv8Zs_30/codi.webp",
+        "width": 254,
+        "height": 254
+       }
+      },
+      "reference": {
+       "label": "AudioCaps caption of the input audio (not given to the model)",
+       "value": "woman giving speech"
+      }
+     },
+     {
+      "id": "ta2i-000090896-HXUuFdvQbFY_10",
+      "source_id": "000090896-HXUuFdvQbFY_10",
+      "figure": "Fig. 16",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A motorcycle under a street light."
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ta2i/000090896-HXUuFdvQbFY_10/input.mp3",
+        "duration": 9.51
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ta2i/000090896-HXUuFdvQbFY_10/ours_ft.webp",
+        "width": 249,
+        "height": 249
+       },
+       "ours_cfg": {
+        "type": "image",
+        "src": "assets/images/ta2i/000090896-HXUuFdvQbFY_10/ours_cfg.webp",
+        "width": 249,
+        "height": 249
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ta2i/000090896-HXUuFdvQbFY_10/flowbind.webp",
+        "width": 249,
+        "height": 249
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ta2i/000090896-HXUuFdvQbFY_10/codi.webp",
+        "width": 249,
+        "height": 249
+       }
+      },
+      "reference": {
+       "label": "AudioCaps caption of the input audio (not given to the model)",
+       "value": "a motorcycle passing by"
+      }
+     }
+    ]
+   }
+  ],
+  "ia2t": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "ia2t-000138647-J90TZy7yE2U_0",
+      "source_id": "000138647-J90TZy7yE2U_0",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/ia2t/000138647-J90TZy7yE2U_0/input.webp",
+        "width": 384,
+        "height": 384
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ia2t/000138647-J90TZy7yE2U_0/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "text",
+        "value": "A green frog is sitting on a flower shrub, and a frog croaks."
+       },
+       "ours_cfg": {
+        "type": "text",
+        "value": "this green frog is buzzing and a frog perched on a soft colorful fruit branch"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "A frog sitting on some leaves"
+       },
+       "codi": {
+        "type": "text",
+        "value": "frog fly in a tree fire"
+       }
+      }
+     },
+     {
+      "id": "ia2t-000049864-k_pQcinpcg8_60",
+      "source_id": "000049864-k_pQcinpcg8_60",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/ia2t/000049864-k_pQcinpcg8_60/input.webp",
+        "width": 370,
+        "height": 245
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ia2t/000049864-k_pQcinpcg8_60/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "text",
+        "value": "A cityscape overlooking a storm as lightning and intense rainstorms over a rainy sky."
+       },
+       "ours_cfg": {
+        "type": "text",
+        "value": "rapid and heavy rain is heard before the thunderclap occurs, then thunderbolts occur over the sky"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "Lightning flashes over the thunder and mountains with rushing"
+       },
+       "codi": {
+        "type": "text",
+        "value": "stormstorm and rain, bright sky colors"
+       }
+      }
+     },
+     {
+      "id": "ia2t-000024243-jnaiC60Q89Y_0",
+      "source_id": "000024243-jnaiC60Q89Y_0",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/ia2t/000024243-jnaiC60Q89Y_0/input.webp",
+        "width": 384,
+        "height": 487
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ia2t/000024243-jnaiC60Q89Y_0/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "text",
+        "value": "A woman sits on a chair next to a window, while a cat next to her meows."
+       },
+       "ours_cfg": {
+        "type": "text",
+        "value": "a woman speaks against a table next to a cat with a cat meow"
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "as a woman with a cat sitting on her windowsill"
+       },
+       "codi": {
+        "type": "text",
+        "value": "catwoman of people watches the cat woman's book"
+       }
+      }
+     },
+     {
+      "id": "ia2t-000270436-LYAA2acYSJA_80",
+      "source_id": "000270436-LYAA2acYSJA_80",
+      "conditions": [
+       {
+        "type": "image",
+        "src": "assets/images/ia2t/000270436-LYAA2acYSJA_80/input.webp",
+        "width": 576,
+        "height": 384
+       },
+       {
+        "type": "audio",
+        "src": "assets/audio/ia2t/000270436-LYAA2acYSJA_80/input.mp3",
+        "duration": 10.0
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "text",
+        "value": "A brown bear swims in the water as the stream flows rapidly."
+       },
+       "ours_cfg": {
+        "type": "text",
+        "value": "porous bear is swimming in the water and splashing."
+       },
+       "flowbind": {
+        "type": "text",
+        "value": "A bear clawing in water stream"
+       },
+       "codi": {
+        "type": "text",
+        "value": "river is walking by brown white water."
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "ti2i": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "ti2i-00008_00026__000260244",
+      "source_id": "00008_00026__000260244",
+      "figure": "Fig. 3",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A man with a long beard."
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2i/00008_00026__000260244/input.webp",
+        "width": 169,
+        "height": 229
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ti2i/00008_00026__000260244/ours_ft.webp",
+        "width": 338,
+        "height": 338
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ti2i/00008_00026__000260244/flowbind.webp",
+        "width": 338,
+        "height": 338
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ti2i/00008_00026__000260244/codi.webp",
+        "width": 338,
+        "height": 338
+       }
+      }
+     },
+     {
+      "id": "ti2i-00006_00010__000103990",
+      "source_id": "00006_00010__000103990",
+      "figure": "Fig. 3",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A painting of a pier at sunset."
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2i/00006_00010__000103990/input.webp",
+        "width": 229,
+        "height": 229
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ti2i/00006_00010__000103990/ours_ft.webp",
+        "width": 338,
+        "height": 338
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ti2i/00006_00010__000103990/flowbind.webp",
+        "width": 338,
+        "height": 338
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ti2i/00006_00010__000103990/codi.webp",
+        "width": 338,
+        "height": 338
+       }
+      }
+     },
+     {
+      "id": "ti2i-00004_00017__000178367",
+      "source_id": "00004_00017__000178367",
+      "figure": "Fig. 3",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A living room with pink wall."
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2i/00004_00017__000178367/input.webp",
+        "width": 229,
+        "height": 229
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ti2i/00004_00017__000178367/ours_ft.webp",
+        "width": 338,
+        "height": 338
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ti2i/00004_00017__000178367/flowbind.webp",
+        "width": 338,
+        "height": 338
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ti2i/00004_00017__000178367/codi.webp",
+        "width": 338,
+        "height": 338
+       }
+      }
+     },
+     {
+      "id": "ti2i-00005_00000__000003109",
+      "source_id": "00005_00000__000003109",
+      "figure": "Fig. 17",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "A lighthouse on an island."
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2i/00005_00000__000003109/input.webp",
+        "width": 270,
+        "height": 203
+       }
+      ],
+      "outputs": {
+       "ours_ft": {
+        "type": "image",
+        "src": "assets/images/ti2i/00005_00000__000003109/ours_ft.webp",
+        "width": 338,
+        "height": 338
+       },
+       "flowbind": {
+        "type": "image",
+        "src": "assets/images/ti2i/00005_00000__000003109/flowbind.webp",
+        "width": 338,
+        "height": 338
+       },
+       "codi": {
+        "type": "image",
+        "src": "assets/images/ti2i/00005_00000__000003109/codi.webp",
+        "width": 338,
+        "height": 338
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "ti2a": [
+   {
+    "id": "selected",
+    "label": "Examples",
+    "note": "",
+    "samples": [
+     {
+      "id": "ti2a-000240880-YPlDSw0viWM_10",
+      "source_id": "000240880-YPlDSw0viWM_10",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "a man speaks and music plays"
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2a/000240880-YPlDSw0viWM_10/input.webp",
+        "width": 480,
+        "height": 360
+       }
+      ],
+      "reference": {
+       "label": "Caption of the input image (not given to the model)",
+       "value": "A man wearing a hat and a colorful shirt is holding a guitar."
+      },
+      "outputs": {
+       "ours_ft": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000240880-YPlDSw0viWM_10/ours_ft.mp3",
+        "duration": 10.24
+       },
+       "ours_cfg": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000240880-YPlDSw0viWM_10/ours_cfg.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000240880-YPlDSw0viWM_10/flowbind.mp3",
+        "duration": 10.24
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000240880-YPlDSw0viWM_10/codi.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "ti2a-000057550--p8OnzI0K7E_30",
+      "source_id": "000057550--p8OnzI0K7E_30",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "some type of animal purring or grunting"
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2a/000057550--p8OnzI0K7E_30/input.webp",
+        "width": 400,
+        "height": 303
+       }
+      ],
+      "reference": {
+       "label": "Caption of the input image (not given to the model)",
+       "value": "A brown bear with a wet nose and wet fur."
+      },
+      "outputs": {
+       "ours_ft": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000057550--p8OnzI0K7E_30/ours_ft.mp3",
+        "duration": 10.24
+       },
+       "ours_cfg": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000057550--p8OnzI0K7E_30/ours_cfg.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000057550--p8OnzI0K7E_30/flowbind.mp3",
+        "duration": 10.24
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000057550--p8OnzI0K7E_30/codi.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "ti2a-000274259-58PdolDpC1k_30",
+      "source_id": "000274259-58PdolDpC1k_30",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "animal panting and moving around"
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2a/000274259-58PdolDpC1k_30/input.webp",
+        "width": 400,
+        "height": 311
+       }
+      ],
+      "reference": {
+       "label": "Caption of the input image (not given to the model)",
+       "value": "A white dog with a black nose is painted in a picture."
+      },
+      "outputs": {
+       "ours_ft": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000274259-58PdolDpC1k_30/ours_ft.mp3",
+        "duration": 10.24
+       },
+       "ours_cfg": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000274259-58PdolDpC1k_30/ours_cfg.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000274259-58PdolDpC1k_30/flowbind.mp3",
+        "duration": 10.24
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000274259-58PdolDpC1k_30/codi.mp3",
+        "duration": 10.24
+       }
+      }
+     },
+     {
+      "id": "ti2a-000236139-RyGZKo8h-oM_30",
+      "source_id": "000236139-RyGZKo8h-oM_30",
+      "conditions": [
+       {
+        "type": "text",
+        "value": "heavy pouring rain"
+       },
+       {
+        "type": "image",
+        "src": "assets/images/ti2a/000236139-RyGZKo8h-oM_30/input.webp",
+        "width": 575,
+        "height": 384
+       }
+      ],
+      "reference": {
+       "label": "Caption of the input image (not given to the model)",
+       "value": "A large crowd of people are walking down a busy street, holding umbrellas to shield themselves from the rain."
+      },
+      "outputs": {
+       "ours_ft": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000236139-RyGZKo8h-oM_30/ours_ft.mp3",
+        "duration": 10.24
+       },
+       "ours_cfg": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000236139-RyGZKo8h-oM_30/ours_cfg.mp3",
+        "duration": 10.24
+       },
+       "flowbind": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000236139-RyGZKo8h-oM_30/flowbind.mp3",
+        "duration": 10.24
+       },
+       "codi": {
+        "type": "audio",
+        "src": "assets/audio/ti2a/000236139-RyGZKo8h-oM_30/codi.mp3",
+        "duration": 10.24
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "fallback_text": {
+  "ta2i": [
+   {
+    "id": "000002072-bYcNTWgMOec_50",
+    "text_condition": "A large house is situated on a cliff overlooking the ocean.",
+    "audio_caption": "waves are moving across the water and crashing ashore"
+   },
+   {
+    "id": "000064777-BrIm11Uf6Ik_30",
+    "text_condition": "A black and white photo of a boat in the water.",
+    "audio_caption": "a motor boat traveling quickly on water, crashing waves and wind followed by light thumps"
+   },
+   {
+    "id": "000008703-2mgALEJv8Zs_30",
+    "text_condition": "A woman with a flower crown on her head.",
+    "audio_caption": "woman giving speech"
+   },
+   {
+    "id": "000090896-HXUuFdvQbFY_10",
+    "text_condition": "A motorcycle is parked under a street light.",
+    "audio_caption": "a motorcycle passing by"
+   },
+   {
+    "id": "000281842-h3DDs0h05fQ_30",
+    "text_condition": "A beautiful blue ocean with waves crashing on the rocks.",
+    "audio_caption": "waves crashing and water splashing"
+   },
+   {
+    "id": "000112179-LVfHy22eWPI_6",
+    "text_condition": "A man with a beard and mustache is holding a basketball.",
+    "audio_caption": "a basketball bouncing followed by a clang and a man talking"
+   },
+   {
+    "id": "000115744-5AG10CnTlDc_11",
+    "text_condition": "A woman in a polka dot dress walks down a city street.",
+    "audio_caption": "a woman speaks, traffic passes, footsteps"
+   }
+  ],
+  "ti2i": [
+   {
+    "id": "00008_00026__000260244",
+    "text_condition": "A man with a long beard and red turban wearing a white shirt."
+   },
+   {
+    "id": "00006_00010__000103990",
+    "text_condition": "A painting of a pier at sunset with a cloudy sky."
+   },
+   {
+    "id": "00004_00017__000178367",
+    "text_condition": "A living room with a table and chairs has a pink wall."
+   },
+   {
+    "id": "00000_00005__000050839",
+    "text_condition": "A woman in a pink dress looks at herself in a mirror she holds."
+   },
+   {
+    "id": "00005_00000__000003109",
+    "text_condition": "A red lighthouse is on a small island in the middle of the ocean."
+   },
+   {
+    "id": "00004_00017__000174702",
+    "text_condition": "A group of women wearing hats and dresses are sitting together while another group wears colorful dresses and head coverings."
+   },
+   {
+    "id": "00000_00005__000057800",
+    "text_condition": "A blonde woman with blue eyes and blue shirt and yellow earrings"
+   }
+  ],
+  "ia2t": [
+   {
+    "id": "000138647-J90TZy7yE2U_0",
+    "figure": "Fig. 2 (right)",
+    "image_caption": "A green frog with red eyes is sitting on a leaf.",
+    "audio_caption": "a frog croaks nearby",
+    "outputs": {
+     "ours_ft": "A green frog is sitting on a flower shrub, and a frog croaks.",
+     "ours_cfg": "this green frog is buzzing and a frog perched on a soft colorful fruit branch",
+     "flowbind": "A frog sitting on some leaves",
+     "codi": "frog fly in a tree fire"
+    }
+   },
+   {
+    "id": "000049864-k_pQcinpcg8_60",
+    "figure": "Fig. 2 (right)",
+    "image_caption": "A city skyline is lit up by a lightning bolt.",
+    "audio_caption": "lightning strikes and thunder rings out",
+    "outputs": {
+     "ours_ft": "A cityscape overlooking a storm as lightning and intense rainstorms over a rainy sky.",
+     "ours_cfg": "rapid and heavy rain is heard before the thunderclap occurs, then thunderbolts occur over the sky",
+     "flowbind": "Lightning flashes over the thunder and mountains with rushing",
+     "codi": "stormstorm and rain, bright sky colors"
+    }
+   },
+   {
+    "id": "000024243-jnaiC60Q89Y_0",
+    "figure": "Fig. 2 (right)",
+    "image_caption": "A woman sits on a chair next to a cat and a plant.",
+    "audio_caption": "a woman and a cat meowing",
+    "outputs": {
+     "ours_ft": "A woman sits in a cat on a chair next to a window, while a cat next to her meows.",
+     "ours_cfg": "a woman speaks against a table next to a cat with a cat meow and a kittens nearby playing",
+     "flowbind": "as a woman with a cat sitting on her windowsill",
+     "codi": "catwoman of people watches the cat woman's book"
+    }
+   },
+   {
+    "id": "000258870-3u3Do2iz354_20",
+    "figure": "Fig. 18",
+    "image_caption": "A waterfall is seen between two large rocks.",
+    "audio_caption": "water flowing and falling",
+    "outputs": {
+     "ours_ft": "A waterfall with a rocky bottom, with the water flowing downstream and the rock in the middle.",
+     "ours_cfg": "waterfall with rocky cliff",
+     "flowbind": "opez of water and rocks flowing waterfall",
+     "codi": "water is falling into the water and coming into the water"
+    }
+   },
+   {
+    "id": "000270436-LYAA2acYSJA_80",
+    "figure": "Fig. 18",
+    "image_caption": "A brown bear is walking through the water, with its head down.",
+    "audio_caption": "water flowing down a stream",
+    "outputs": {
+     "ours_ft": "A brown bear swims in the water as the stream flows rapidly, while the fish swims.",
+     "ours_cfg": "porous bear is swimming in the water, splashing and splashing",
+     "flowbind": "A bear clawing in water stream",
+     "codi": "river is walking by brown white water."
+    }
+   },
+   {
+    "id": "000052419-1SQ04CeLIwU_180",
+    "figure": "Fig. 18",
+    "image_caption": "A small boat is on a lake with mountains in the background.",
+    "audio_caption": "a boat is sailing on the water",
+    "outputs": {
+     "ours_ft": "A boat on a lake reflects the mountains in the background as a boat floats on the water.",
+     "ours_cfg": "as a quiet rowboat motorboat floats on the water followed by mountains in the background water noise",
+     "flowbind": "A boat rider moving in the water with mountains.",
+     "codi": "wind on a mountain with a wave crashing on a sea with a blue <unk> in the water"
+    }
+   },
+   {
+    "id": "000064628-4cTbExAultA_30",
+    "figure": "Fig. 18",
+    "image_caption": "A painting of a city with a large tower and a clock.",
+    "audio_caption": "a clock is ticking",
+    "outputs": {
+     "ours_ft": "A painting of a city with a castle and a large clock tower in the center.",
+     "ours_cfg": "an painting of a city with a large building and a clock tower, with a clock.",
+     "flowbind": "An oil painting of a clock and tomatoes",
+     "codi": "clock in the eye of a hall by the starlight bridge"
+    }
+   }
+  ]
+ }
+}

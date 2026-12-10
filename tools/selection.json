@@ -1,0 +1,458 @@
+{
+  "_readme": "Explicit, ID-based sample selection for the Modaliff project page. Edit IDs here, then run `python3 tools/prepare_assets.py`. Every ID is joined to its manifest by key (never by sort order). Samples whose source files are missing are skipped and listed in website_private/missing_assets.json.",
+  "random_seed": 2027,
+  "one_to_one": {
+    "t2i": {
+      "paper_ids": [
+        208,
+        145,
+        993,
+        1018,
+        1085,
+        768,
+        485,
+        1054
+      ],
+      "show_ids": [
+        "t2i-0000145",
+        "t2i-0000768",
+        "t2i-0000993",
+        "t2i-0000485"
+      ]
+    },
+    "i2t": {
+      "paper_ids": [
+        161,
+        2466,
+        474,
+        4584,
+        2884,
+        671,
+        2273,
+        1077
+      ],
+      "ranked_extra_n": 8,
+      "random_n": 8,
+      "show_ids": [
+        "i2t-0000161",
+        "i2t-0000671",
+        "i2t-0002884",
+        "i2t-0001077"
+      ]
+    },
+    "a2i": {
+      "paper_ids": [
+        171,
+        215,
+        57,
+        100,
+        4268,
+        11600,
+        2494,
+        11721
+      ],
+      "extra_ids": [
+        86,
+        114,
+        1741,
+        1180,
+        1967,
+        142,
+        9868
+      ],
+      "show_ids": [
+        "a2i-0000171",
+        "a2i-0000057",
+        "a2i-0011600",
+        "a2i-0011721"
+      ]
+    },
+    "a2t": {
+      "paper_ids": [
+        500,
+        55,
+        56,
+        64,
+        214,
+        216,
+        240,
+        248
+      ],
+      "ranked_extra_n": 8,
+      "random_n": 8,
+      "show_ids": [
+        "a2t-0000500",
+        "a2t-0000055",
+        "a2t-0000216",
+        "a2t-0000240"
+      ]
+    },
+    "t2a": {
+      "notebook": "demo_one2one_generation.ipynb",
+      "notebook_cell_marker": "prompts_t2a",
+      "generated": {
+        "candidates": "gen/candidates_one2one.json",
+        "outputs": "gen/out/t2a",
+        "baselines": {
+          "flowbind": "gen/out/baselines/flowbind",
+          "codi": "gen/out/baselines/codi",
+          "omniflow": "gen/out/baselines/omniflow"
+        }
+      },
+      "show_ids": [
+        "t2a-650",
+        "t2a-559",
+        "t2a-57",
+        "t2a-487"
+      ]
+    },
+    "_show_readme": "show_ids: the 4 examples displayed per task. T->I, I->T, A->I, A->T: 4 of the 8 rows of the paper's appendix figures (paper_ids). T->A and I->A (no paper figure): generated for the page, picked by the CLAP scores in website_private/gen/scores_one2one.json.",
+    "i2a": {
+      "generated": {
+        "candidates": "gen/candidates_one2one.json",
+        "outputs": "gen/out/i2a",
+        "inputs": "gen/out/inputs/i2a",
+        "baselines": {
+          "flowbind": "gen/out/baselines/flowbind",
+          "codi": "gen/out/baselines/codi",
+          "omniflow": "gen/out/baselines/omniflow"
+        }
+      },
+      "show_ids": [
+        "i2a-ADtA2TMXVvo_000042",
+        "i2a-b_kvMCmoZw0_000030",
+        "i2a-W_UE04p_tYY_000105",
+        "i2a-l5O87Umi7DI_000210"
+      ]
+    }
+  },
+  "multi_condition": {
+    "ta2i": {
+      "main_ids": [
+        "000002072-bYcNTWgMOec_50",
+        "000064777-BrIm11Uf6Ik_30",
+        "000008703-2mgALEJv8Zs_30"
+      ],
+      "appendix_ids": [
+        "000090896-HXUuFdvQbFY_10",
+        "000281842-h3DDs0h05fQ_30",
+        "000112179-LVfHy22eWPI_6",
+        "000115744-5AG10CnTlDc_11"
+      ],
+      "show_ids": [
+        "000002072-bYcNTWgMOec_50",
+        "000064777-BrIm11Uf6Ik_30",
+        "000008703-2mgALEJv8Zs_30",
+        "000090896-HXUuFdvQbFY_10"
+      ],
+      "pdf_rows": {
+        "000002072-bYcNTWgMOec_50": {
+          "figure": "Fig. 2",
+          "page": 6,
+          "cells": {
+            "ours_ft": 1,
+            "ours_cfg": 2,
+            "flowbind": 3,
+            "codi": 4
+          },
+          "text": "A large house on cliff overlooking ocean."
+        },
+        "000064777-BrIm11Uf6Ik_30": {
+          "figure": "Fig. 2",
+          "page": 6,
+          "cells": {
+            "ours_ft": 6,
+            "ours_cfg": 7,
+            "flowbind": 8,
+            "codi": 9
+          },
+          "text": "A photo of a boat in the water.",
+          "audio": "website_private/gen/inputs/raw_audio/BrIm11Uf6Ik_30.wav"
+        },
+        "000008703-2mgALEJv8Zs_30": {
+          "figure": "Fig. 2",
+          "page": 6,
+          "cells": {
+            "ours_ft": 11,
+            "ours_cfg": 12,
+            "flowbind": 13,
+            "codi": 14
+          },
+          "text": "A woman with a flower crown."
+        },
+        "000090896-HXUuFdvQbFY_10": {
+          "figure": "Fig. 16",
+          "page": 20,
+          "cells": {
+            "ours_ft": 1,
+            "ours_cfg": 2,
+            "flowbind": 3,
+            "codi": 4
+          },
+          "text": "A motorcycle under a street light."
+        },
+        "000281842-h3DDs0h05fQ_30": {
+          "figure": "Fig. 16",
+          "page": 20,
+          "cells": {
+            "ours_ft": 6,
+            "ours_cfg": 7,
+            "flowbind": 8,
+            "codi": 9
+          },
+          "text": "A blue ocean, waves crashing on rocks."
+        }
+      }
+    },
+    "ia2t": {
+      "main_ids": [
+        "000138647-J90TZy7yE2U_0",
+        "000049864-k_pQcinpcg8_60",
+        "000024243-jnaiC60Q89Y_0"
+      ],
+      "appendix_ids": [
+        "000258870-3u3Do2iz354_20",
+        "000270436-LYAA2acYSJA_80",
+        "000052419-1SQ04CeLIwU_180",
+        "000064628-4cTbExAultA_30"
+      ],
+      "show_ids": [
+        "000138647-J90TZy7yE2U_0",
+        "000049864-k_pQcinpcg8_60",
+        "000024243-jnaiC60Q89Y_0",
+        "000270436-LYAA2acYSJA_80"
+      ],
+      "paper_text": {
+        "000138647-J90TZy7yE2U_0": {
+          "figure": "Fig. 2",
+          "ours_ft": "A green frog is sitting on a flower shrub, and a frog croaks.",
+          "ours_cfg": "this green frog is buzzing and a frog perched on a soft colorful fruit branch",
+          "flowbind": "A frog sitting on some leaves",
+          "codi": "frog fly in a tree fire"
+        },
+        "000049864-k_pQcinpcg8_60": {
+          "figure": "Fig. 2",
+          "ours_ft": "A cityscape overlooking a storm as lightning and intense rainstorms over a rainy sky.",
+          "ours_cfg": "rapid and heavy rain is heard before the thunderclap occurs, then thunderbolts occur over the sky",
+          "flowbind": "Lightning flashes over the thunder and mountains with rushing",
+          "codi": "stormstorm and rain, bright sky colors"
+        },
+        "000024243-jnaiC60Q89Y_0": {
+          "figure": "Fig. 2",
+          "ours_ft": "A woman sits on a chair next to a window, while a cat next to her meows.",
+          "ours_cfg": "a woman speaks against a table next to a cat with a cat meow",
+          "flowbind": "as a woman with a cat sitting on her windowsill",
+          "codi": "catwoman of people watches the cat woman's book"
+        },
+        "000270436-LYAA2acYSJA_80": {
+          "figure": "Fig. 18",
+          "ours_ft": "A brown bear swims in the water as the stream flows rapidly.",
+          "ours_cfg": "porous bear is swimming in the water and splashing.",
+          "flowbind": "A bear clawing in water stream",
+          "codi": "river is walking by brown white water."
+        }
+      }
+    },
+    "ti2i": {
+      "main_ids": [
+        "00008_00026__000260244",
+        "00006_00010__000103990",
+        "00004_00017__000178367",
+        "00009_00011__000117141"
+      ],
+      "fig3_visible_rows": 3,
+      "appendix_ids": [
+        "00000_00005__000050839",
+        "00005_00000__000003109",
+        "00004_00017__000174702",
+        "00000_00005__000057800"
+      ],
+      "show_ids": [
+        "00008_00026__000260244",
+        "00006_00010__000103990",
+        "00004_00017__000178367",
+        "00005_00000__000003109"
+      ],
+      "pdf_rows": {
+        "00008_00026__000260244": {
+          "figure": "Fig. 3",
+          "page": 7,
+          "cells": {
+            "input": 0,
+            "ours_ft": 1,
+            "flowbind": 2,
+            "codi": 3
+          },
+          "text": "A man with a long beard."
+        },
+        "00006_00010__000103990": {
+          "figure": "Fig. 3",
+          "page": 7,
+          "cells": {
+            "input": 4,
+            "ours_ft": 5,
+            "flowbind": 6,
+            "codi": 7
+          },
+          "text": "A painting of a pier at sunset."
+        },
+        "00004_00017__000178367": {
+          "figure": "Fig. 3",
+          "page": 7,
+          "cells": {
+            "input": 8,
+            "ours_ft": 9,
+            "flowbind": 10,
+            "codi": 11
+          },
+          "text": "A living room with pink wall."
+        },
+        "00005_00000__000003109": {
+          "figure": "Fig. 17",
+          "page": 21,
+          "cells": {
+            "input": 4,
+            "ours_ft": 5,
+            "flowbind": 6,
+            "codi": 7
+          },
+          "text": "A lighthouse on an island."
+        }
+      }
+    },
+    "_show_readme": "show_ids: the 4 displayed test items per task. (T+A)->I, (I+A)->T, (T+I)->I are rows of the paper figures (Fig. 2/3 first, then Fig. 16/17/18); (T+A)->I and (T+I)->I images are extracted from paper/main.pdf (pdf_rows: page + embedded-image index per cell, checked against the rendered figure). (T+I)->A has no paper figure: the stored Table-3 outputs (all four methods) are shown for test items whose conditions are complementary (the text gives the sound event in generic terms, e.g. 'an animal grunting', 'music plays', and the image identifies the source or scene: bear, guitar, dog, crowded street). Candidates: website_private/gen/candidates_ti2a_compl.json (29 items found by caption search over the 1000 test items), picked by CLAP of the output vs text, image caption and composed caption (website_private/gen/scores_ti2a_compl.json). The Fig. 2 boat row (000064777-BrIm11Uf6Ik_30) shows the short caption 'A photo of a boat in the water.' (pdf_rows text), as chosen by the authors for the paper figure; its input audio is the AudioCaps clip BrIm11Uf6Ik_30. Displayed text follows the paper figures: pdf_rows[stem].text is the text condition printed in Fig. 2/3/16/17 ((T+A)->I, (T+I)->I), and ia2t.paper_text holds the (I+A)->T captions as printed in Fig. 2/18; all were read from paper/main.pdf by position.",
+    "ti2a": {
+      "show_ids": [
+        "000240880-YPlDSw0viWM_10",
+        "000057550--p8OnzI0K7E_30",
+        "000274259-58PdolDpC1k_30",
+        "000236139-RyGZKo8h-oM_30"
+      ],
+      "source": "table3"
+    }
+  },
+  "figures": {
+    "_note": "Crop boxes in PDF points (x0, y0, x1, y1) on the given 1-based page of paper/main.pdf. Boxes stop above each caption; whitespace is trimmed automatically.",
+    "fig1_architecture": {
+      "page": 3,
+      "box": [
+        54,
+        50,
+        560,
+        313
+      ],
+      "dpi": 300,
+      "paper_ref": "Figure 1"
+    },
+    "fig2_ta2i": {
+      "page": 6,
+      "box": [
+        54,
+        50,
+        301,
+        216
+      ],
+      "dpi": 260,
+      "paper_ref": "Figure 2 (left)"
+    },
+    "fig2_ia2t": {
+      "page": 6,
+      "box": [
+        307.5,
+        50,
+        560,
+        216
+      ],
+      "dpi": 260,
+      "paper_ref": "Figure 2 (right)"
+    },
+    "fig3_ti2i": {
+      "page": 7,
+      "box": [
+        54,
+        50,
+        294,
+        248
+      ],
+      "dpi": 260,
+      "paper_ref": "Figure 3"
+    },
+    "fig4_role_pe": {
+      "page": 7,
+      "box": [
+        54,
+        286,
+        294,
+        424
+      ],
+      "dpi": 260,
+      "paper_ref": "Figure 4"
+    },
+    "fig5_text_ae": {
+      "page": 12,
+      "box": [
+        54,
+        50,
+        560,
+        335
+      ],
+      "dpi": 220,
+      "paper_ref": "Figure 5"
+    },
+    "fig10_cfg_scale": {
+      "page": 14,
+      "box": [
+        54,
+        552,
+        560,
+        689
+      ],
+      "dpi": 220,
+      "paper_ref": "Figure 10"
+    },
+    "fig11_poe_weights": {
+      "page": 15,
+      "box": [
+        54,
+        50,
+        560,
+        213
+      ],
+      "dpi": 240,
+      "paper_ref": "Figure 11"
+    },
+    "fig16_ta2i": {
+      "page": 20,
+      "box": [
+        54,
+        50,
+        560,
+        521
+      ],
+      "dpi": 200,
+      "paper_ref": "Figure 16"
+    },
+    "fig17_ti2i": {
+      "page": 21,
+      "box": [
+        54,
+        50,
+        560,
+        570
+      ],
+      "dpi": 200,
+      "paper_ref": "Figure 17"
+    },
+    "fig18_ia2t": {
+      "page": 22,
+      "box": [
+        54,
+        50,
+        560,
+        613
+      ],
+      "dpi": 200,
+      "paper_ref": "Figure 18"
+    }
+  }
+}
