@@ -84,14 +84,11 @@ the missing-file list and the rsync request to `../website_private/`, outside th
 When previously missing multi-condition media appear, those sections switch from the static paper
 figures to interactive example carousels automatically.
 
-## Deploy (only after author approval)
+## Deploy (GitHub Pages)
 
-The deployable site is this folder minus `tools/`, `README.md` and `.gitignore`. All URLs are
-relative, so it works at a GitHub Pages sub-path (`https://<user>.github.io/<repo>/`).
-
-1. Create a repository whose root is the contents of `website/`.
-2. Either enable *Settings → Pages → Deploy from branch* (root folder), or use the prepared workflow in
-   `../website_private/deploy/github-pages.yml` (manual trigger; it excludes `tools/`).
-3. Run `python3 tools/validate_site.py` before every push.
+The site is published by `.github/workflows/pages.yml` on every push to `main` (or by hand from the Actions tab),
+with *Settings → Pages → Source* set to **GitHub Actions**. The workflow uploads this folder minus `tools/`,
+`README.md`, `.gitignore` and `.github/`. All URLs are relative, so the page works at the repository sub-path
+(`https://<user>.github.io/<repo>/`). Run `python3 tools/validate_site.py` before every push.
 
 Do not commit model weights, datasets or raw evaluation dumps; `.gitignore` blocks common formats.

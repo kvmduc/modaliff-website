@@ -214,6 +214,8 @@ def check_data():
 def check_deploy():
     total, count, big, sym, hidden, forbidden, leaks = 0, 0, [], [], [], [], []
     for root, dirs, files in os.walk(WEB, followlinks=False):
+        if Path(root) == WEB:
+            dirs[:] = [d for d in dirs if d != ".git"]   # git metadata is not part of the site
         for d in list(dirs):
             if (Path(root) / d).is_symlink():
                 sym.append(str(Path(root) / d))
@@ -224,7 +226,7 @@ def check_deploy():
                 sym.append(str(rel)); continue
             if fn.startswith(".") and fn != ".gitignore":
                 hidden.append(str(rel))
-            if any(part.startswith(".") for part in rel.parts[:-1]):
+            if rel.parts[0] != ".github" and any(part.startswith(".") for part in rel.parts[:-1]):   # .github/ holds the Pages workflow, excluded from the artifact
                 hidden.append(str(rel))
             if p.suffix.lower() in FORBIDDEN_EXT:
                 forbidden.append(str(rel))
@@ -240,7 +242,7 @@ def check_deploy():
                             continue      # this file lists the patterns themselves
                         leaks.append(f"{rel}: {hit}")
     ok(not sym, f"no symlinks in website/ {sym[:3]}")
-    ok(not hidden, f"no hidden files or directories besides .gitignore {hidden[:3]}")
+    ok(not hidden, f"no hidden files or directories besides .gitignore and .github/ {hidden[:3]}")
     ok(not forbidden, f"no checkpoints, raw audio or archives {forbidden[:3]}")
     ok(not big, f"no file over 25 MB {big}")
     ok(not leaks, f"no machine paths, usernames or e-mail addresses in text files {leaks[:5]}")
