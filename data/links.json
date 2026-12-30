@@ -1,4 +1,5 @@
 {
   "_readme": "Public links shown on the page. Only add URLs the authors have verified.",
-  "paper": "https://arxiv.org/abs/2610.25533"
+  "paper": "https://arxiv.org/abs/2610.25533",
+  "code": "https://github.com/kvmduc/modaliff"
 }
